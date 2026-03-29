@@ -27,7 +27,7 @@ import { Adminuser } from "./pages/Adminuser";
 import { Adminlayout } from "./components/layout/Adminlayout";
 import { Admincategory } from "./pages/Admincategory";
 import { Searchresult } from "./pages/Searchresult";
-import { PublicRoute } from "./components/Publicroute";
+import {PublicRoute} from "./components/PublicRoute";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 
 export const App = () => {
